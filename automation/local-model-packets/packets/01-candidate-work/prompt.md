@@ -1,30 +1,14 @@
-# Return one JATR R4.2/R4.3 dependency-evidence coverage artifact
+# Return the literal JATR R4.2/R4.3 coverage artifact
 
 Family lineage:
 `MD-LIN-SFQ-0001-JATR-R42-R43-DEPENDENCY-EVIDENCE-COVERAGE-01`,
-opportunity 1.
+opportunity 2 and final `repair_once`.
 
-Frozen source-owner evidence:
+Frozen source-owner evidence: the complete literal artifact below.
 
-- The frozen dependency question asks which named dated official record, if
-  any, establishes whether R4.3 early review depends on, follows, or is
-  independent of R4.2 visibility policy and what relation that record states.
-- The FAA 737 MAX Timeline says the FAA addressed all JATR recommendations that
-  applied to the 737 MAX before return to service, but it does not identify
-  R4.2 or R4.3 individually or establish systemwide implementation.
-- The FAA Changed Product Rule Recommendations record says the IAWG charter
-  included reviewing related JATR recommendations and developing proposals for
-  FAA review and approval, but it establishes reform activity rather than
-  individual adoption or implementation.
-- Neither frozen record identifies R4.2 and R4.3 individually or states a
-  dependency, sequence, or independence relation between them. The dependency
-  answer remains unknown.
-- The records, supported relations, scope limits, coverage result, pointers,
-  unknowns, and owner boundaries are copied literally below.
-
-Return no code fence. Return only the literal artifact below and no other text.
-Do not browse, acquire another record, add facts, infer or answer a dependency
-or sequence, claim implementation or effect, or authorize any action.
+Do not browse. Return no code fence. Return only the artifact below. Its first line must be `---`; its final line
+must end with `authorized.` Do not add a code fence, preamble, closing
+delimiter, facts, inference, answer, source acquisition, or action.
 
 ---
 artifact_type: jatr_r42_r43_dependency_evidence_coverage_draft

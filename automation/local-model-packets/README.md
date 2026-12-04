@@ -872,3 +872,25 @@ opportunity because the completed predecessor-hash replay created no eligible
 family opportunity. The two slots, model capacity, cadence, `CMD-0001`, P8,
 disposition, transfer, graduation, deployment, publication, and all external-
 action boundaries remain unchanged.
+
+The first dependency-evidence coverage opportunity ran the exact current
+prompt bytes but reached the 16,384-token generation limit with zero response
+bytes. It retained no candidate content or owner effect. One shortened
+`repair_once`, opportunity 2 and final, now supplies the same literal coverage
+artifact with less instructional overhead; another no-benefit result completes
+and retires the family.
+
+The first exact-current R4.4/R4.5/R4.6 relation-question attempt repeated the
+already-published relation-question artifact plus one trailing delimiter.
+Frontier retained no duplicate owner effect and terminally dispositioned it as
+`already_handled` and `not_admitted`, closing the exact-hash transport boundary
+without creating a second family opportunity.
+
+Exploration rotates to
+`MD-LIN-SFQ-0001-JATR-R44-R45-R46-INFORMATION-CONTINUITY-RELATION-EVIDENCE-COVERAGE-01`,
+opportunity 1. It tests the exact relation-evidence question against the two
+already-frozen official implementation-scope records and preserves that
+neither record identifies R4.4 through R4.6 individually or states a relation
+among them. The two slots, model capacity, cadence, `CMD-0001`, P8,
+disposition, transfer, graduation, deployment, publication, and all external-
+action boundaries remain unchanged.

@@ -113,25 +113,24 @@ or count an emitted artifact, a duplicate, a receipt, packet preparation, or
 ## Current slot boundary
 
 The candidate slot carries
-`MD-LIN-SFQ-0001-JATR-R42-R43-DEPENDENCY-EVIDENCE-COVERAGE-01`, opportunity 1.
+`MD-LIN-SFQ-0001-JATR-R42-R43-DEPENDENCY-EVIDENCE-COVERAGE-01`, opportunity 2
+and final `repair_once`.
 It tests the exact R4.2/R4.3 dependency question against the two already-frozen
 official implementation-scope records without browsing or inventing an answer.
-The prior dependency-question response preserved the complete literal artifact
-apart from its final newline. Frontier normalized that newline, published the
-explicitly unverified question, and completed the useful family with complete
-retention, no candidate error, and light ordinary verification and integration.
+Its first exact-current attempt reached the 16,384-token generation limit and
+returned zero bytes. The shortened repair preserves the same literal artifact
+and source boundary with less instructional overhead. Another no-benefit result
+completes and retires the family.
 
 The proving slot carries
-`MD-LIN-SFQ-0001-JATR-R44-R45-R46-INFORMATION-CONTINUITY-RELATION-EVIDENCE-QUESTION-01`,
+`MD-LIN-SFQ-0001-JATR-R44-R45-R46-INFORMATION-CONTINUITY-RELATION-EVIDENCE-COVERAGE-01`,
 opportunity 1. It asks which named dated official record, if any, states a
 relation among the R4.4 fragmentation-control, R4.5 change-highlighting, and
-R4.6 interaction-record-custody components without inferring sequence,
-cumulative mechanism, adoption, implementation, or effect. The prior boundary
-response returned the complete artifact plus one trailing delimiter; Frontier
-removed only that delimiter and normalized the final newline, completing the
-useful family with light candidate and ordinary Frontier burden. A later
-predecessor-hash replay repeated the already-published boundary apart from its
-final newline and is terminally `already_handled` without a duplicate owner
-effect or eligible relation-question opportunity. Generation-27 guidance is
-expired and was neither projected nor adopted. Capacity, cadence, model,
-candidate state, and all external-action boundaries remain unchanged.
+R4.6 interaction-record-custody components by testing the two already-frozen
+official implementation-scope records without inferring sequence, cumulative
+mechanism, adoption, implementation, or effect. The exact-current prior
+relation-question attempt repeated the already-published artifact plus one
+trailing delimiter and is terminally `already_handled` without a duplicate
+owner effect or second family opportunity. Generation-27 guidance is expired
+and was neither projected nor adopted. Capacity, cadence, model, candidate
+state, and all external-action boundaries remain unchanged.
